@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce</title>
+    <link rel="stylesheet"
+href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css">
+
+</head>
+
+<body>
+    <section class="header_menu" id="header_menu">
+        <div class="container-fluid px-0 shadow">
+            <nav class="navbar navbar-expand-lg navbar-light bg-light py-3">
+                <div class="container-fluid">
+                  <a class="navbar-brand" href="index.html">E-Shop</a>
+              
+                  <button class="navbar-toggler" type="button" 
+                    data-toggle="collapse" 
+                    data-target="#navbarSupportedContent"
+                    aria-controls="navbarSupportedContent" 
+                    aria-expanded="false" 
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                  </button>
+              
+                  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mr-auto mb-0">
+                      <li class="nav-item active">
+                        <a class="nav-link" href="index.html">Home</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="product.html">Product</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="category.html">Category</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Us</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                      </li>
+                    </ul>
+              
+                    <div class="search mr-3">
+                      <a href="search.html" class="btn btn-sm btn-outline-primary">
+                        Search
+                      </a>
+                    </div>
+              
+                    <div class="cart">
+                      <a href="cart.html">
+                        <i class="fas fa-shopping-cart fa-2x"></i>
+                        <span class="badge badge-pill badge-primary">2</span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </nav>
+              
+        </div>
+
+    </section>
+
+    <!-- product section -->
+
+
+    <section class="products py-5 my-5" id="products">
+        <div class="container ">
+            <div class="section_title text-center mb-5">
+                <h1 class="text-capitalize">Products</h1>
+            </div>
+            <div class="row">
+                <div class="col-md-3 border-right mb-5">
+                    <h4 class="mb-5 border-bottom">Filters</h4>
+                    <div class="mb-5">
+                        <label><b>Category</b></label>
+                        <ul class="list-group" style="color: black;">
+                            <li class="list-group-item">Category 1</li>
+                            <li class="list-group-item">Category 2</li>
+                            <li class="list-group-item">Category 3</li>
+                            <li class="list-group-item">Category 4</li>
+                            <li class="list-group-item">Category 5</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <form>
+                            <div class="form-group">
+                                <label><b>Price</b></label>
+                                <input type="range" min="100" max="1000" step="100" class="form-control-range">
+                            </div>
+                        </form>
+                        <div class="d-flex justify-content-between">
+                            <label>₹100</label>
+                            <label>₹1000</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-9">
+                    <div class="row mb-5">
+                        <div class="col-md-4 col-12">
+                            <div class="single_product shadow text-center p-1">
+                                <div class="product_img">
+                                    <a href="product_details.html"><img src="assets/image/saree1.jpg"
+                                            class="img img-fluid" alt=""></a>
+                                </div>
+                                <div class="product-caption my-3">
+                                    <div class="product-ratting">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                    </div>
+                                    <h5><a href="product_details.html">Saree with
+                                            details</a></h5>
+                                    <div class="price">
+                                        <b><span class="mr-1">₹</span><span>400</span></b>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-12">
+                            <div class="single_product shadow text-center p-1 mt-4 mb-4">
+                                <div class="product_img">
+                                    <a href="product_details.html"><img src="assets/image/kid3.jpg"
+                                            class="img img-fluid" alt=""></a>
+                                    <div class="new_product">
+                                        <span class="badge  badge-pill badge-danger py-2 px-3">New</span>
+                                    </div>
+                                </div>
+                                <div class="product-caption my-3">
+                                    <div class="product-ratting">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                    </div>
+                                    <h5><a href="product_details.html">Kid gown with
+                                            details</a></h5>
+                                    <div class="price">
+                                        <b><span class="mr-1">₹</span><span>400</span></b>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-12">
+                            <div class="single_product shadow text-center p-1">
+                                <div class="product_img">
+                                    <a href="product_details.html"><img src="assets/image/download (4).jpg"
+                                            class="img img-fluid" alt=""></a>
+                                    <div class="new_product">
+                                        <span class="badge  badge-pill badge-danger py-2 px-3">New</span>
+                                    </div>
+                                </div>
+                                <div class="product-caption my-3">
+                                    <div class="product-ratting">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                    </div>
+                                    <h5><a href="product_details.html">shirts with
+                                            details</a></h5>
+                                    <div class="price">
+                                        <b><span class="mr-1">₹</span><span>400</span></b>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-4 col-12">
+                            <div class="single_product shadow text-center p-1">
+                                <div class="product_img">
+                                    <a href="product_details.html"><img src="assets/image/gown2.jpg"
+                                            class="img img-fluid" alt=""></a>
+                                    <div class="new_product">
+                                        <span class="badge  badge-pill badge-danger py-2 px-3">New</span>
+                                    </div>
+                                </div>
+                                <div class="product-caption my-3">
+                                    <div class="product-ratting">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                    </div>
+                                    <h5><a href="product_detail.html">gown with
+                                            details</a></h5>
+                                    <div class="price">
+                                        <b><span class="mr-1">₹</span><span>400</span></b>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-12">
+                            <div class="single_product shadow text-center p-1 mt-4 mb-4">
+                                <div class="product_img">
+                                    <a href="product_details.html"><img src="assets/image/kid10.jpg"
+                                            class="img img-fluid" alt=""></a>
+                                    <div class="new_product">
+                                        <span class="badge  badge-pill badge-danger py-2 px-3">New</span>
+                                    </div>
+                                </div>
+                                <div class="product-caption my-3">
+                                    <div class="product-ratting">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                    </div>
+                                    <h5><a href="product_detail.html">kids wear with
+                                            details</a></h5>
+                                    <div class="price">
+
+                                        <b><span class="mr-1">₹</span><span>400</span></b>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-12">
+                            <div class="single_product shadow text-center p-1">
+                                <div class="product_img">
+                                    <a href="product_details.html"><img src="assets/image/images (2).jpg"
+                                            class="img img-fluid" alt=""></a>
+                                </div>
+                                <div class="product-caption my-3">
+                                    <div class="product-ratting">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                    </div>
+                                    <h5><a href="product_detail.html">men shout with
+                                            details</a></h5>
+                                    <div class="price">
+                                        <b><span class="mr-1">₹</span><span>400</span></b>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+    <section class="footer_section pt-5 pb-2" id="footer_section">
+        <footer>
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-md-3 col-6 pl-small-15">
+                        <div class="footer_title">
+                            <a href="index.html"><img src="assets/image/logo.png" width="150px" class="img img-fluid" alt="logo"></a>
+                        </div>
+                        <div>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam, sequi expedita
+                            repudiandae impedit nulla ipsa corporis et, vero, suscipit quaerat optio numquam cumque quia
+                            unde.
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="footer_title pt-3 mb-3">
+                            <h3>Quick link</h3>
+                        </div>
+                        <div class="footer_links">
+                            <ul>
+                                <li><a href="about.html">About</a></li>
+                                <li><a href="javascript: ;">Offers & Discount</a></li>
+                                <li><a href="javascript: ;">Get Coupon</a></li>
+                                <li><a href="contact.html">contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="footer_title pt-3 mb-3">
+                            <h3>New Products</h3>
+                        </div>
+                        <div class="footer_links">
+                            <ul>
+                                <li><a href="javascript: ;">Woman Cloth</a></li>
+                                <li><a href="javascript: ;">Fashtion accesssories</a></li>
+                                <li><a href="javascript: ;">Man Accessories</a></li>
+                                <li><a href="javascript: ;">Rubber made Toys</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="footer_title pt-3 mb-3">
+                            <h3>Support</h3>
+                        </div>
+                        <div class="footer_links">
+                            <ul>
+                                <li><a href="javascript: ;">Frequently Asked Questions</a></li>
+                                <li><a href="javascript: ;">Terms & Conditions</a></li>
+                                <li><a href="javascript: ;">Privacy Policy</a></li>
+                                <li><a href="javascript: ;">Report a payment Issue</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-top">
+                <h6 class="text-center mt-3"> Copyright @2026 All rights reserved</h6>
+            </div>
+        </footer>
+    </section>
+ <!-- Scroll To Top Button -->
+<button id="scrollTopBtn" 
+style="position:fixed;bottom:30px;right:30px;
+background:#0d6efd;color:#fff;border:none;
+padding:10px 15px;border-radius:50%;
+display:none;z-index:999;">
+<i class="fas fa-arrow-up"></i>
+</button>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="script.js"></script>
+    
+</body>
+
+</html>

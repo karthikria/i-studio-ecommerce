@@ -1,0 +1,256 @@
+/* ===================================
+   GLOBAL RESET & BASE LAYOUT
+=================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #f8f9fa, #eef2f7);
+  color: #333;
+  scroll-behavior: smooth;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+section {
+  padding: 70px 0;
+}
+
+.container {
+  max-width: 1200px;
+}
+
+/* ===================================
+   SECTION TITLES
+=================================== */
+.section_title h1 {
+  font-weight: 700;
+  letter-spacing: 1px;
+  position: relative;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.section_title h1::after {
+  content: "";
+  width: 60%;
+  height: 4px;
+  background: linear-gradient(90deg, #0d6efd, #6610f2);
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 10px;
+}
+
+/* ===================================
+   NAVBAR (Clean Modern Look)
+=================================== */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #ffffff !important;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 22px;
+}
+
+.nav-link {
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #0d6efd !important;
+}
+
+/* ===================================
+   UNIVERSAL CARD STYLE (Applies Everywhere)
+=================================== */
+.card,
+.single_product,
+.border,
+.bg_cart_1,
+.bg_checkout_1 {
+  background: #ffffff !important;
+  border-radius: 18px !important;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+  transition: 0.3s ease;
+}
+
+.card:hover,
+.single_product:hover,
+.contact .border:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+}
+
+/* ===================================
+   PRODUCT IMAGES
+=================================== */
+.product_img img,
+.product_image img,
+.img-fluid {
+  border-radius: 15px;
+  transition: 0.4s ease;
+}
+
+.product_img img:hover,
+.product_image img:hover {
+  transform: scale(1.04);
+}
+
+/* ===================================
+   BUTTONS
+=================================== */
+.btn {
+  border-radius: 30px !important;
+  padding: 8px 25px !important;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(45deg, #0d6efd, #6610f2);
+  border: none;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+}
+
+/* ===================================
+   TABLES (Search & Cart)
+=================================== */
+.table {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.table-hover tbody tr:hover {
+  background-color: #f1f3f5;
+}
+
+.table img {
+  border-radius: 10px;
+}
+
+/* ===================================
+   FORMS
+=================================== */
+.form-control {
+  border-radius: 12px;
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+}
+
+.form-control:focus {
+  box-shadow: 0 0 0 3px rgba(13,110,253,0.1);
+  border-color: #0d6efd;
+}
+
+/* ===================================
+   QUANTITY INPUT
+=================================== */
+.quantity {
+  width: 70px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+/* ===================================
+   ABOUT & TEXT
+=================================== */
+.about img {
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.about_text p {
+  line-height: 1.8;
+  color: #555;
+}
+
+/* ===================================
+   TESTIMONIAL
+=================================== */
+.testimonial {
+  color: #fff;
+}
+
+.avatar img {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+}
+
+/* ===================================
+   ORDER CONFIRMATION
+=================================== */
+.order_confirmation img {
+  max-width: 140px;
+  margin-bottom: 20px;
+}
+
+/* ===================================
+   FOOTER
+=================================== */
+.footer_section {
+  background: linear-gradient(45deg, #212529, #343a40);
+  color: #fff;
+  margin-top: auto;
+  padding-top: 60px;
+}
+
+.footer_section ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.footer_section a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer_section a:hover {
+  color: #0d6efd;
+}
+
+.footer_section .border-top {
+  border-color: rgba(255,255,255,0.2) !important;
+  padding: 20px 0;
+}
+
+/* ===================================
+   RESPONSIVE
+=================================== */
+@media (max-width: 768px) {
+
+  section {
+    padding: 50px 0;
+  }
+
+  .navbar-brand {
+    font-size: 18px;
+  }
+
+  .single_product {
+    margin-bottom: 20px;
+  }
+
+  .bg_cart_1,
+  .bg_checkout_1 {
+    margin-bottom: 20px;
+  }
+
+}
