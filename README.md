@@ -1,4 +1,4 @@
-#🛒 E-Commerce Website
+# 🛒 E-Commerce Website
 
 A responsive front-end E-Commerce website built using HTML, CSS, JavaScript, Bootstrap, and jQuery.
 This project simulates an online shopping platform with product listing, cart management, checkout, and order confirmation features.
@@ -63,23 +63,41 @@ This project simulates an online shopping platform with product listing, cart ma
 ## 📂 Project Structure
 
 E-Commerce/
+ 
 │
+ 
 ├── index.html
+
 ├── product.html
+
 ├── product_details.html
+
 ├── category.html
+
 ├── cart.html
+
 ├── checkout.html
+
 ├── order_confirmation.html
+
 ├── contact.html
+
 ├── search.html
+
 ├── about.html
+
 │
+
 ├── style.css
+
 ├── script.js
+
 │
+
 └── assets/
+
     ├── image/
+    
     └── images/
 
 ## 🛠 Technologies Used
